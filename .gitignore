@@ -5,3 +5,6 @@ __pycache__/
 *.pkl
 *.joblib
 .DS_Store
+venv/
+__pycache__/
+*.pyc
